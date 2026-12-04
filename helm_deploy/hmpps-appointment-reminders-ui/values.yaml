@@ -67,6 +67,7 @@ generic-service:
       - digital_staff_and_mojo
       - unilink_staff
       - probation
+      - moj_cloud_platform # for Pingdom checks
 
 generic-prometheus-alerts:
   targetApplication: hmpps-appointment-reminders-ui
