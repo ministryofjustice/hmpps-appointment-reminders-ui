@@ -9,6 +9,13 @@
         "expiry": "2026-12-01",
         "notes": "No untrusted brace expansion"
       }
+    },
+    {
+      "GHSA-c6wh-w8c3-cv3g|mv>rimraf>glob": {
+        "active": true,
+        "expiry": "2027-01-07",
+        "notes": "Bunyan only uses mv for rotating-file streams; the app logs to a formatted console stream. Patched glob no longer supports rimraf 2's callback API."
+      }
     }
   ]
 }
