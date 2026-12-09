@@ -90,7 +90,7 @@
     "axe-core": "4.14.1",
     "axe-html-reporter": "2.2.11",
     "concurrently": "^10.0.7",
-    "cypress": "^15.20.0",
+    "cypress": "^16.5.0",
     "cypress-axe": "1.7.0",
     "cypress-multi-reporters": "^2.1.0",
     "del": "^8.0.1",
