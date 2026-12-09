@@ -75,6 +75,7 @@ jobs:
           path: |
             integration-tests/videos/
             integration_tests/screenshots/
+            test_results/accessibility.html
 
   helm_lint:
     strategy:
