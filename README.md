@@ -80,6 +80,10 @@ npm run int-test # Run the tests in headless mode
 npm run int-test-ui # Run the tests with the Cypress UI
 ```
 
+The integration tests include automated axe checks against WCAG 2.2 AA criteria.
+The accessibility report is written to `test_results/accessibility.html` and is
+also included in the CI integration-test artifacts.
+
 ## Support
 
 For any issues or questions, please contact the Probation Integration team via
