@@ -1,7 +1,9 @@
 import express from 'express'
 
 import createError from 'http-errors'
+
 import { telemetryMiddleware } from '@ministryofjustice/hmpps-azure-telemetry'
+
 import nunjucksSetup from './utils/nunjucksSetup'
 import errorHandler from './errorHandler'
 import authorisationMiddleware from './middleware/authorisationMiddleware'
@@ -14,7 +16,6 @@ import setUpStaticResources from './middleware/setUpStaticResources'
 import setUpWebRequestParsing from './middleware/setupRequestParsing'
 import setUpWebSecurity from './middleware/setUpWebSecurity'
 import setUpWebSession from './middleware/setUpWebSession'
-
 
 import routes from './routes'
 import type { Services } from './services'
