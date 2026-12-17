@@ -27,7 +27,7 @@
     "setup": "npm ci && hmpps-npm-script-run-allowlist"
   },
   "engines": {
-    "node": "^24",
+    "node": "^24.15.0",
     "npm": "^11"
   },
   "dependencies": {
@@ -67,7 +67,7 @@
     "@jgoz/esbuild-plugin-typecheck": "^5.0.0",
     "@ministryofjustice/eslint-config-hmpps": "^1.0.4",
     "@ministryofjustice/frontend-types": "2.0.3",
-    "@ministryofjustice/hmpps-npm-script-allowlist": "0.0.6",
+    "@ministryofjustice/hmpps-npm-script-allowlist": "0.2.0",
     "@ministryofjustice/hmpps-precommit-hooks": "3.0.2",
     "@tsconfig/node24": "^24.0.5",
     "@types/bunyan": "^1.8.11",
