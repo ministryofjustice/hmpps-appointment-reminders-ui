@@ -1,10 +1,15 @@
-import nock from 'nock'
 import { Request } from 'express'
 import verifyToken from './tokenVerification'
 import config from '../config'
 
 describe('token verification api tests', () => {
-  let fakeApi: nock.Scope
+  let nock: typeof import('nock').default
+  let fakeApi: ReturnType<typeof nock>
+
+  beforeAll(async () => {
+    const nockModule = await import('nock')
+    nock = nockModule.default
+  })
 
   beforeEach(() => {
     config.apis.tokenVerification.url = 'http://localhost:8100'
