@@ -38,6 +38,18 @@ describe('format date', () => {
   ])('%s formatDate(%s, %s)', (_: string, input: ZonedDateTime, expected: string) => {
     expect(formatDate(input)).toEqual(expected)
   })
+
+  it('formats the London notification date across UTC midnight', () => {
+    const date = parseDate('2025-06-30T23:15:00Z')
+
+    expect(formatDate(date, 'eeee, d MMMM yyyy')).toEqual('Tuesday, 1 July 2025')
+    expect(formatDate(date, 'HH:mma')).toEqual('00:15AM')
+  })
+
+  it('formats both sides of the spring clock change in London', () => {
+    expect(formatDate(parseDate('2025-03-30T00:59:00Z'), 'HH:mm')).toEqual('00:59')
+    expect(formatDate(parseDate('2025-03-30T01:00:00Z'), 'HH:mm')).toEqual('02:00')
+  })
 })
 
 describe('parse date', () => {
