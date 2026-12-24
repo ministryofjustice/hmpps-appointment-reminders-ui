@@ -31,7 +31,7 @@
     "npm": "^11"
   },
   "dependencies": {
-    "@aws-sdk/client-sqs": "^3.1164.0",
+    "@aws-sdk/client-sqs": "^3.1194.0",
     "@js-joda/core": "^6.3.2",
     "@js-joda/locale": "^5.2.0",
     "@js-joda/locale_en": "^6.0.0",
@@ -66,9 +66,9 @@
   "devDependencies": {
     "@jgoz/esbuild-plugin-typecheck": "^5.0.0",
     "@ministryofjustice/eslint-config-hmpps": "^1.0.4",
-    "@ministryofjustice/frontend-types": "2.0.3",
+    "@ministryofjustice/frontend-types": "2.1.1",
     "@ministryofjustice/hmpps-npm-script-allowlist": "0.2.0",
-    "@ministryofjustice/hmpps-precommit-hooks": "3.0.2",
+    "@ministryofjustice/hmpps-precommit-hooks": "3.1.0",
     "@tsconfig/node24": "^24.0.5",
     "@types/bunyan": "^1.8.11",
     "@types/bunyan-format": "^0.2.9",
@@ -80,7 +80,7 @@
     "@types/jsonwebtoken": "^9.0.10",
     "@types/mocha": "10.0.10",
     "@types/node": "^24.13.2",
-    "@types/nunjucks": "^3.2.6",
+    "@types/nunjucks": "^3.2.7",
     "@types/passport": "^1.0.17",
     "@types/passport-oauth2": "^1.8.0",
     "@types/superagent": "^8.1.11",
@@ -89,7 +89,7 @@
     "aws-sdk-client-mock": "^4.1.0",
     "axe-core": "4.14.1",
     "axe-html-reporter": "2.2.11",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.1.0",
     "cypress": "^15.20.0",
     "cypress-axe": "1.7.0",
     "cypress-multi-reporters": "^2.1.0",
@@ -102,12 +102,12 @@
     "jest-html-reporter": "^4.4.3",
     "jest-junit": "^17.0.0",
     "jsonwebtoken": "^9.0.3",
-    "lint-staged": "^17.6.0",
+    "lint-staged": "^17.7.1",
     "nock": "^15.0.7",
     "supertest": "^7.3.2",
     "ts-jest": "^29.4.15",
     "typescript": "^5.9.3",
-    "wiremock": "^3.13.2"
+    "wiremock": "^3.13.3"
   },
   "overrides": {
     "@opentelemetry/core": "^2.8.0",
