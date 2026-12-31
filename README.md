@@ -11,18 +11,14 @@ Management interface for monitoring probation appointment SMS reminders.
 
 You'll need to install:
 
-* [NodeJS](https://nodejs.org/)*
+* [Node.js 26.x](https://nodejs.org/download/release/latest-v26.x)
 
-*If you're already using [nvm](https://github.com/nvm-sh/nvm) or [fnm](https://github.com/Schniz/fnm), run:
-`nvm install --latest-npm` at the project root to install the correct Node version automatically.
+If you use [nvm](https://github.com/nvm-sh/nvm) or [fnm](https://github.com/Schniz/fnm), run `nvm install` or `fnm use --install-if-missing` at the project root to select the Node.js version from `.nvmrc`.
 
-### Dependencies
+## Installing dependencies
+By default no pre or post install scripts will be run during npm install. Instead a list of configured install scripts will be run via the npm script allowlist tool.
 
-Install NPM package dependencies:
-
-```shell
-npm install
-```
+Instead of running npm install, run npm run setup - this will run an npm ci to install any dependencies and then run any configured install scripts.
 
 ### Run the service
 

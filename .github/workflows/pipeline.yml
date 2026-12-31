@@ -29,6 +29,7 @@ jobs:
     secrets: inherit
     with:
       install_command: 'npm run setup'
+      npm_version: '12'
 
   unit_tests:
     uses: ministryofjustice/hmpps-github-actions/.github/workflows/node_unit_tests.yml@7ad2baf9691297bf1052df0d33d65fdd01165ebf # v2.23.10
@@ -51,8 +52,9 @@ jobs:
             ./node_modules
             ~/.cache/Cypress
           key: ${{ runner.os }}-build-node-modules-${{ hashFiles('**/package-lock.json', '!**/node_modules/**') }}
-      - name: npm ci
+      - name: Install integration test dependencies
         run: |
+          npm install -g npm@12
           npm ci --no-audit
           npx cypress install
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
