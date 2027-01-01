@@ -31,7 +31,7 @@
     "npm": "^11"
   },
   "dependencies": {
-    "@aws-sdk/client-sqs": "^3.1198.0",
+    "@aws-sdk/client-sqs": "^3.1199.0",
     "@js-joda/core": "^6.3.2",
     "@js-joda/locale": "^6.0.2",
     "@js-joda/locale_en": "^6.0.0",
